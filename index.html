@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090711">
+<title>اعتماد | VPN — سرور تانل و وایرگارد</title>
+<style>
+:root{--bg:#090711;--panel:#151122;--panel2:#1d1730;--purple:#9b5cff;--pink:#d16bff;--text:#f7f3ff;--muted:#b9aecb;--line:#302542}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#281344 0,transparent 38%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid #ffffff12}
+.logo{font-size:20px;font-weight:800;display:flex;gap:10px;align-items:center}.logo-mark{width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg,var(--purple),var(--pink));display:grid;place-items:center;box-shadow:0 0 25px #9b5cff66}
+nav .links{display:flex;gap:26px;color:var(--muted);font-size:14px}nav .links a:hover{color:white}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border-radius:13px;background:linear-gradient(110deg,var(--purple),#7137d4);font-weight:700;box-shadow:0 8px 28px #8f4bdf35;border:1px solid #ffffff20;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}.btn.ghost{background:#ffffff09;box-shadow:none;border:1px solid var(--line)}
+.hero{padding:90px 0 78px;display:grid;grid-template-columns:1.12fr .88fr;gap:50px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#d7baff;background:#9b5cff18;border:1px solid #9b5cff55;padding:6px 13px;border-radius:99px;font-size:13px}
+h1{font-size:clamp(36px,5vw,60px);line-height:1.35;margin:20px 0 16px;letter-spacing:-1.5px}h1 span{background:linear-gradient(90deg,#c59aff,#efb5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:17px;max-width:570px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;color:#c9bdd8;font-size:13px}.trust span:before{content:"✓";color:#c28cff;margin-left:7px}
+.visual{min-height:360px;position:relative;display:grid;place-items:center}
+.orbit{width:min(340px,78vw);aspect-ratio:1;border-radius:50%;border:1px solid #a56aff55;display:grid;place-items:center;box-shadow:0 0 90px #8c42e533,inset 0 0 60px #8c42e51c;position:relative}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #a56aff36;border-radius:50%;inset:26px}.orbit:after{inset:56px}
+.shield{width:150px;height:175px;clip-path:polygon(50% 0,91% 17%,85% 68%,50% 100%,15% 68%,9% 17%);background:linear-gradient(145deg,#b77cff,#6129bd);display:grid;place-items:center;font-size:64px;filter:drop-shadow(0 15px 25px #9b5cff77)}
+.float{position:absolute;background:#1a1428;border:1px solid #4b3568;padding:12px 16px;border-radius:14px;box-shadow:0 15px 35px #0007;font-size:13px;color:#e8dcf8}.float.one{top:48px;right:0}.float.two{bottom:42px;left:0}
+section{padding:65px 0}.section-head{text-align:center;margin-bottom:32px}.section-head h2{font-size:32px;margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature,.plan,.faq{background:linear-gradient(145deg,#191329,#110e1c);border:1px solid var(--line);border-radius:20px;padding:24px}
+.feature .ico{width:45px;height:45px;border-radius:14px;background:#9b5cff22;display:grid;place-items:center;font-size:22px;margin-bottom:12px}.feature h3{margin:0 0 6px;font-size:18px}.feature p{margin:0;color:var(--muted);font-size:14px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}.five-plans{grid-template-columns:repeat(3,1fr)}.plan{position:relative}.plan.popular{border-color:#a66bff;box-shadow:0 0 35px #8c42e522}.tag{position:absolute;top:-13px;right:22px;background:linear-gradient(90deg,#a65cff,#7539cf);padding:3px 13px;border-radius:99px;font-size:12px;font-weight:bold}
+.plan h3{font-size:20px;margin:4px 0}.price{font-size:29px;font-weight:800;margin:12px 0 2px}.price small{font-size:13px;color:var(--muted);font-weight:400}.plan .desc{color:var(--muted);font-size:13px;margin:0 0 18px}.plan ul{padding:0;list-style:none;color:#ddd2eb;font-size:14px;margin:18px 0 24px}.plan li{padding:7px 0;border-bottom:1px solid #ffffff0d}.plan li:before{content:"✓";color:#bd8cff;margin-left:9px}.plan .btn{width:100%}
+.note{font-size:12px;color:#9e91b0;text-align:center;margin-top:18px}
+.faqs{display:grid;grid-template-columns:1fr 1fr;gap:14px}.faq h3{font-size:16px;margin:0 0 7px}.faq p{font-size:14px;color:var(--muted);margin:0}
+.cta{background:linear-gradient(110deg,#291447,#171025);border:1px solid #65428c;border-radius:24px;padding:38px;text-align:center}.cta h2{margin:0 0 8px;font-size:28px}.cta p{color:var(--muted);margin:0 0 20px}
+footer{padding:28px 0;border-top:1px solid #ffffff12;color:#9589a7;font-size:12px;margin-top:65px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:1000px){.five-plans{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:60px 0 35px;gap:10px}.visual{min-height:300px}.features,.plans,.five-plans{grid-template-columns:1fr}.faqs{grid-template-columns:1fr}nav .links{display:none}.section-head h2{font-size:27px}.cta{padding:28px 18px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav>
+ <a class="logo" href="#"><span class="logo-mark">✦</span> اعتماد | VPN</a>
+ <div class="links"><a href="#features">ویژگی‌ها</a><a href="#plans">پلن‌ها</a><a href="#faq">سوالات متداول</a></div>
+ <a class="btn" href="https://t.me/vvamiry" target="_blank" rel="noopener">سفارش در تلگرام</a>
+</nav>
+</header>
+<main>
+<section class="hero wrap">
+ <div>
+  <div class="eyebrow">✦ تجربه‌ای امن‌تر و آزادتر</div>
+  <h1>اتصال مطمئن،<br><span>بدون دردسر</span></h1>
+  <p class="lead">سرور تانل و وایرگارد؛ پلن مناسب خودت را انتخاب کن و برای ثبت سفارش مستقیم به تلگرام پیام بده.</p>
+  <div class="actions"><a class="btn" href="#plans">مشاهده پلن‌ها</a><a class="btn ghost" href="https://t.me/vvamiry" target="_blank" rel="noopener">ارتباط با پشتیبانی</a></div>
+  <div class="trust"><span>فرآیند سفارش ساده</span><span>پشتیبانی تلگرامی</span><span>پلن‌های متنوع</span></div>
+ </div>
+ <div class="visual"><div class="orbit"><div class="shield">✓</div></div><div class="float one">🔒 حریم خصوصی مهم است</div><div class="float two">✦ انتخاب پلن متناسب با نیازت</div></div>
+</section>
+<section id="features" class="wrap">
+ <div class="section-head"><h2>چرا اعتماد | VPN؟</h2><p>اطلاعات شفاف، انتخاب راحت و ارتباط مستقیم</p></div>
+ <div class="features">
+  <article class="feature"><div class="ico">⚡</div><h3>انتخاب متناسب با نیاز</h3><p>پلن موردنظرت را بر اساس مدت و حجم موردنیاز انتخاب کن.</p></article>
+  <article class="feature"><div class="ico">🔐</div><h3>توجه به حریم خصوصی</h3><p>با آگاهی از شرایط سرویس و سیاست‌های آن تصمیم بگیر.</p></article>
+  <article class="feature"><div class="ico">💬</div><h3>پشتیبانی تلگرامی</h3><p>برای پرسیدن سوال و ثبت سفارش، مستقیم به پشتیبانی تلگرام پیام بده.</p></article>
+ </div>
+</section>
+<section id="plans" class="wrap">
+ <div class="section-head"><h2>پلن‌های سرور تانل و وایرگارد</h2><p>قیمت‌ها به هزار تومان هستند؛ برای خرید روی دکمه هر پلن بزن.</p></div>
+ <div class="plans five-plans">
+<article class="plan"><h3>پلن ۱۰ گیگابایت</h3><div class="price">۵۰ <small>هزار تومان</small></div><p class="desc">سرور تانل و وایرگارد | اعتبار یک ماهه</p><ul><li>حجم: ۱۰ گیگابایت</li><li>مدت اعتبار: یک ماه</li><li>نوع سرویس: تانل و وایرگارد</li><li>ثبت سفارش در تلگرام</li></ul><a class="btn" href="https://t.me/vvamiry" target="_blank" rel="noopener">خرید این پلن</a></article>
+<article class="plan"><h3>پلن ۲۰ گیگابایت</h3><div class="price">۹۵ <small>هزار تومان</small></div><p class="desc">سرور تانل و وایرگارد | اعتبار یک ماهه</p><ul><li>حجم: ۲۰ گیگابایت</li><li>مدت اعتبار: یک ماه</li><li>نوع سرویس: تانل و وایرگارد</li><li>ثبت سفارش در تلگرام</li></ul><a class="btn" href="https://t.me/vvamiry" target="_blank" rel="noopener">خرید این پلن</a></article>
+<article class="plan"><h3>پلن ۳۰ گیگابایت</h3><div class="price">۱۱۵ <small>هزار تومان</small></div><p class="desc">سرور تانل و وایرگارد | اعتبار یک ماهه</p><ul><li>حجم: ۳۰ گیگابایت</li><li>مدت اعتبار: یک ماه</li><li>نوع سرویس: تانل و وایرگارد</li><li>ثبت سفارش در تلگرام</li></ul><a class="btn" href="https://t.me/vvamiry" target="_blank" rel="noopener">خرید این پلن</a></article>
+<article class="plan"><h3>پلن ۵۰ گیگابایت</h3><div class="price">۱۷۰ <small>هزار تومان</small></div><p class="desc">سرور تانل و وایرگارد | اعتبار یک ماهه</p><ul><li>حجم: ۵۰ گیگابایت</li><li>مدت اعتبار: یک ماه</li><li>نوع سرویس: تانل و وایرگارد</li><li>ثبت سفارش در تلگرام</li></ul><a class="btn" href="https://t.me/vvamiry" target="_blank" rel="noopener">خرید این پلن</a></article>
+<article class="plan"><h3>پلن ۱۰۰ گیگابایت</h3><div class="price">۲۷۵ <small>هزار تومان</small></div><p class="desc">سرور تانل و وایرگارد | اعتبار یک ماهه</p><ul><li>حجم: ۱۰۰ گیگابایت</li><li>مدت اعتبار: یک ماه</li><li>نوع سرویس: تانل و وایرگارد</li><li>ثبت سفارش در تلگرام</li></ul><a class="btn" href="https://t.me/vvamiry" target="_blank" rel="noopener">خرید این پلن</a></article>
+ </div>
+ <p class="note">برای ثبت سفارش، روی دکمه خرید پلن موردنظر بزنید تا گفت‌وگوی تلگرام با فروشنده باز شود.</p>
+</section>
+<section id="faq" class="wrap">
+ <div class="section-head"><h2>سوالات متداول</h2><p>پاسخ کوتاه به سوال‌های قبل از خرید</p></div>
+ <div class="faqs">
+  <article class="faq"><h3>چطور سفارش ثبت کنم؟</h3><p>روی دکمه سفارش بزنید و در تلگرام نام پلن موردنظر را برای پشتیبانی ارسال کنید.</p></article>
+  <article class="faq"><h3>مشخصات هر پلن کجاست؟</h3><p>مدت اعتبار، حجم و تعداد دستگاه باید در بخش پلن‌ها به‌صورت دقیق درج شود.</p></article>
+  <article class="faq"><h3>اگر برای انتخاب پلن سوال داشتم؟</h3><p>از طریق دکمه پشتیبانی تلگرام سوالتان را بپرسید.</p></article>
+  <article class="faq"><h3>چه زمانی سرویس فعال می‌شود؟</h3><p>زمان تحویل و فعال‌سازی را پس از هماهنگی با پشتیبانی اعلام کنید.</p></article>
+ </div>
+</section>
+<section class="wrap"><div class="cta"><h2>برای انتخاب سرویس آماده‌ای؟</h2><p>برای دریافت مشاوره و ثبت سفارش، در تلگرام پیام بده.</p><a class="btn" href="https://t.me/vvamiry" target="_blank" rel="noopener">ورود به تلگرام ←</a></div></section>
+</main>
+<footer><div class="wrap foot"><span>© اعتماد | VPN — تمامی حقوق محفوظ است.</span><span><a href="https://t.me/vpn_ete" target="_blank" rel="noopener">کانال تلگرام: @vpn_ete</a> · سفارش: <a href="https://t.me/vvamiry" target="_blank" rel="noopener">@vvamiry</a></span></div></footer>
+</body></html>
